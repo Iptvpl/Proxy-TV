@@ -48,7 +48,7 @@ LOCAL_FILE_PATH = os.environ.get("OUTPUT_M3U", "ctv.m3u")
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 REPO_FULL_NAME = os.environ.get(
     "GITHUB_REPOSITORY",
-    "Iptvpl/Fetch"
+    "Iptvpl/Proxy-TV"
 )
 
 BRANCH = "main"
