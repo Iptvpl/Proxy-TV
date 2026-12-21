@@ -1,18 +1,23 @@
-
 name: Proxy TV
 
 on:
   schedule:
     - cron: '*/5 * * * *'
       timezone: 'Asia/Dhaka'
+
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: proxy-tv-fetch
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     steps:
       - name: Checkout repository
@@ -22,17 +27,61 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: '3.11'
+          cache: 'pip'
 
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      - name: Validate Google credentials
+        env:
+          GOOGLE_CREDENTIALS_JSON: ${{ secrets.GOOGLE_CREDENTIALS_JSON }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+
+          raw = os.environ.get("GOOGLE_CREDENTIALS_JSON", "")
+
+          if not raw.strip():
+              raise SystemExit("GOOGLE_CREDENTIALS_JSON is missing or empty.")
+
+          try:
+              credentials = json.loads(raw)
+          except json.JSONDecodeError as error:
+              raise SystemExit(f"Invalid Google credentials JSON: {error}")
+
+          if credentials.get("type") != "service_account":
+              raise SystemExit("The JSON is not a service-account credential.")
+
+          print("Google credentials validated successfully.")
+          PY
+
       - name: Create Google credentials file
         env:
           GOOGLE_CREDENTIALS_JSON: ${{ secrets.GOOGLE_CREDENTIALS_JSON }}
         run: |
           python -c "import os; open('credentials.json', 'w').write(os.environ['GOOGLE_CREDENTIALS_JSON'])"
+
+      - name: Validate SOCKS5 proxy secret
+        env:
+          SOCKS_URL: ${{ secrets.SOCKS_URL }}
+        run: |
+          python - <<'PY'
+          import os
+          from urllib.parse import urlparse
+
+          proxy = os.environ.get("SOCKS_URL", "")
+          if not proxy:
+              raise SystemExit("SOCKS_URL secret is missing.")
+
+          parsed = urlparse(proxy)
+          if parsed.scheme not in ("socks5", "socks5h") or not parsed.hostname or not parsed.port:
+              raise SystemExit("SOCKS_URL format is invalid.")
+
+          print("SOCKS5 proxy configuration is present.")
+          PY
 
       - name: Run CTV script
         env:
