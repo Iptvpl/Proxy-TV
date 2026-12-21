@@ -23,7 +23,7 @@ GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
 REPO_FULL_NAME = os.environ.get(
     "GITHUB_REPOSITORY",
-    "Iptvpl/Fetch"
+    "Iptvpl/Proxy-TV"
 )
 
 BRANCH = "main"
