@@ -3,7 +3,7 @@ name: Proxy TV
 
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '*/5 * * * *'
       timezone: 'Asia/Dhaka'
   workflow_dispatch:
 
