@@ -1,16 +1,16 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://i.imgur.com/47749Uv.png", BTV HD
-http://10.99.99.99:8282/BTV.HD/index.m3u8?session=03ad82984d02fc2cc4947025b9370f0bcccf8cef-4c630abb46cd34e099bf0a47-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/BTV.HD/index.m3u8?session=d02fe497b5dd0270de4491f4aed7e0bd4fcfac00-0218997ae9b9d0c8ab439a36-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5eN9luP.png", Channel I
-http://10.99.99.99:8282/CHANNEL.I.HD/index.m3u8?session=252dbb32e88a7154c82047aa3940a7bee8799736-bcb658895e9bc7a400d52b21-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/CHANNEL.I.HD/index.m3u8?session=40a59cf052259f7324d410c0d9eab506b841c5e1-7c29715d45271cf6f84bcac6-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XNmcPWE.png", ATN BANGLA
-http://10.99.99.99:8282/ATN.BANGLA.HD/index.m3u8?session=f20c365a5813263f2f5be04c8bccc9bac0b8e4aa-3b3cb940c4cf1912e095aa14-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/ATN.BANGLA.HD/index.m3u8?session=40daf77fd4ddf294085331a1a4a634ee64488551-d662bd296b77239ce35814ab-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DYrTMyz.png", ATN NEWS
-http://10.99.99.99:8282/ATN.NEWS.HD/index.m3u8?session=170e8ff05f714a83e58b519802cd20cca6401ff1-9f41cc80201843a1dd194437-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/ATN.NEWS.HD/index.m3u8?session=e7b4b0283ecf8555da77cc841dd49cb9f4359e84-661860c31198376465310fd5-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FmiKdSA.jpeg", NTV
-http://10.99.99.99:8282/NTV.HD/index.m3u8?session=ed063689a9e31c1435cdfbd435dbfcd7e3685dc4-dbfb422eb5c660b67c7f3a39-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/NTV.HD/index.m3u8?session=d671e6e457278c562cd6ad9e2f85c9a83a38f328-491bcccf8135d5cfc73420ad-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/iHRpmsW.png", Ekushey TV
-http://10.99.99.99:8282/ETV.BANGLA.HD/index.m3u8?session=4a92c8639b776af6bb9e518ddd348e59ea841108-2895d5fef0e84c74abaf8cff-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/ETV.BANGLA.HD/index.m3u8?session=0ae5fa7902735c5faa6811b3bc78754b28ac91b9-8d0d28678989d5ae50b2ee7c-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rrMccxQ.png", RTV
 https://tvsen6.aynaott.com/rtv/tracks-v1a1/mono.ts.m3u8
 
@@ -19,9 +19,9 @@ https://tvsen6.aynaott.com/rtv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ciGtj2b.png", Channel 1
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bs9JgzG.png", MADANI TV HD
-http://10.99.99.99:8282/MADANI.TV.HD/index.m3u8?session=21fa27fc881ccc601d6231b3e5fc096f1dd40c67-d22b45ee2b17e5fe1078ad20-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/MADANI.TV.HD/index.m3u8?session=29c60a38d1b311668d54312aef4ab2f2468a62ba-9eee6dd66948386a8ba5f52e-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RAZykSm.png", PEACE TV BANGLA
-http://10.99.99.99:8282/PEACE.TV.BANGLA.HD/index.m3u8?session=21478dfdcea48f788e760a7fea19371f45c5c961-470e2ad85c094edee9aa80f9-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/PEACE.TV.BANGLA.HD/index.m3u8?session=5217b6f8a7721801bb6980996e4c962702f4d1bc-6ac705a3728db63d020b2f3c-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1  tvg-logo="https://i.imgur.com/TvqZ0Ba.png", Islamic TV
 
 
@@ -44,9 +44,9 @@ http://10.99.99.99:8282/PEACE.TV.BANGLA.HD/index.m3u8?session=21478dfdcea48f788e
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/78iZXeM.png", Bangla TV
-http://10.99.99.99:8282/BANGLA.TV.HD/index.m3u8?session=c651cb21a247d7f7f8f93bc4a09cf80b651e8643-afd316c1840c38ddf271c113-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/BANGLA.TV.HD/index.m3u8?session=3030db96383de529cb2638433d02747b5c6f618e-4bae5403d61baa996e95eb28-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/noUEIyc.png", Bangla Vision
-http://10.99.99.99:8282/BANGLA.VISION.HD/index.m3u8?session=3310eb5571d92a551e11011ed3fbc3440a99398d-38e9d447ab7304dce7f0208d-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/BANGLA.VISION.HD/index.m3u8?session=a7b8376ac9e16d12eaa073a33868b66ace9e7e2a-7220cfdca7c4b1f00b911e14-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Bsglh9k.png", My TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/tracks-v1a1/mono.m3u8
 
@@ -54,12 +54,12 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tryYAgi.jpeg", BijoyTV
-http://10.99.99.99:8282/BIJOY.TV.HD/index.m3u8?session=fe000bda5e5ec509578b3406b83474248da7e571-21c3aa417506ef1805f767fa-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/BIJOY.TV.HD/index.m3u8?session=0d7f23d0928d12b5e38879b34b8b8f34ba0d57e6-dc00215a56ce18b71ca07852-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/iatMgxr.jpeg", Boishakhi TV
-http://10.99.99.99:8282/BOISAKHI.TV.HD/index.m3u8?session=54be0906f94563d80e7ab70f17926350fef4a081-bccaa375d637b2e28816b836-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/BOISAKHI.TV.HD/index.m3u8?session=827268ec50d61d4c126fb39cbfbbd4efff7e8ef2-12f67ff0df130171f6510d4c-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZF1cSxy.png", Deepto TV
 #https://byphdgllyk.gpcdn.net/hls/DeeptoTV/index.m3u8
-http://10.99.99.99:8282/DEEPTOTV.HD/index.m3u8?session=503ac6c5d29ed4393aa01899014106a50cad7f07-59d7f6d77691361d503edc13-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/DEEPTOTV.HD/index.m3u8?session=c5b851af817dfa4ebda77c826db5bd39770bf149-a1e5a59d56b19f696fbcc76f-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KtKYjDv.png", Asian TV
 
 
@@ -72,48 +72,48 @@ http://10.99.99.99:8282/DEEPTOTV.HD/index.m3u8?session=503ac6c5d29ed4393aa018990
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bF66EPV.png", MAASRANGA HD
-http://10.99.99.99:8282/MASRANGA.TV.HD/index.m3u8?session=11388d7ba2a9210dc11a8ae57295a33074c19354-994d0ebe1c1cb3789af4caec-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/MASRANGA.TV.HD/index.m3u8?session=c76fe6d869a1948ebaeabf90db469d2f000e00da-92548d00272585f248418efb-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/V1AUx96.jpeg", NAGORIK
-http://10.99.99.99:8282/NAGORIK.TV.HD/index.m3u8?session=25f9c6a6cdbfaccf81db34c34aed6d4ab0bb4a1e-9c34fea88fc06658bd4faa0f-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/NAGORIK.TV.HD/index.m3u8?session=82e882b432238bf519a177c04f1ac40dd8cb6704-ce1ba55b0136be0cdd3eeb8b-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rIwESEp.png", CHANNEL 24
-http://10.99.99.99:8282/CHANNEL.24.HD/index.m3u8?session=00ad13cd393f51b749d1f09a59007bf1c76061a2-a6f8c2ed8a8c52a7459bc6d9-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/CHANNEL.24.HD/index.m3u8?session=4be56af38593809c68334a80e09c6b27016a587e-fe72b564347e8f933be051e2-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WPjuLih.png", GTV
-http://10.99.99.99:8282/GAZI.TV.HD/index.m3u8?session=07c1ed164ef25e49adf03e1fa2a1754164ae3308-75361a4feac4430769c5dc06-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/GAZI.TV.HD/index.m3u8?session=c20e058f509094090f4f60607ac52004323f9c30-e0abc10adccfbe285b5457cc-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kuQe6DJ.png", Star NEWS
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QUxsHCr.png", NEWS 24
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FLFwJFQ.png", Ekhon TV
-http://10.99.99.99:8282/EAKHON.TV.HD/index.m3u8?session=59928c627f6cbd051a4753200bce551595ccb2c3-b52a20095da13d291e5ed35c-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/EAKHON.TV.HD/index.m3u8?session=a2c43495a7dedccea90191dec5943a35f47afd47-1cf49ac613b5fac7898fd34f-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gxyySjI.png", DBC News
-http://10.99.99.99:8282/DBC.NEWS.HD/index.m3u8?session=c0ba15ae809f0e9fb8017294ad7aef3b57e1d7f3-a5501efd280abb3ba319dec1-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/DBC.NEWS.HD/index.m3u8?session=432798c9fc720b00639ca61d1f42465ba069d604-f15c68fefe7685918f284724-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WITeL9L.png", Ekattor HD
-http://10.99.99.99:8282/EKATTOR.TV.HD/index.m3u8?session=869fe500983ae17280ac488999f56be277b624fa-b6514484eb606d1b84cb9106-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/EKATTOR.TV.HD/index.m3u8?session=58fba59610b40f01d1162bf39db9759cb3c0f18e-7f7e304e895c5c1bb9f3e897-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CDEnOHv.png", INDEPENDENT TV
-http://10.99.99.99:8282/INDEPENDENT.TV/index.m3u8?session=bdb97c23bad0fcce20aac5a8736d57a8c269a43d-f8489a42cd1f10ee9d040a92-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/INDEPENDENT.TV/index.m3u8?session=164b22b369e564dbbc5d67a96f4ab47f55e11ab4-11fe72e856e33c994ce078fe-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/GZdIyZ9.jpeg", SOMOY TV
-http://10.99.99.99:8282/SOMOY.TV.HD/index.m3u8?session=f65b0561dc1da2c4a15909de4ffd174ac63ae436-b7e583638a982b7191596eae-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/SOMOY.TV.HD/index.m3u8?session=6181cbf0db55dd386e89f45c6215a3db5cb006f6-7c8839ccd171f78c9ff96a6c-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RTp8pjI.png", JAMUNA TV
-http://10.99.99.99:8282/JAMUNA.TV/index.m3u8?session=e7cc690d9c6bef173bfa997dc71dbf58b44be57b-2091348e85947e44845787c7-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/JAMUNA.TV/index.m3u8?session=e13f84772975c0d35c0b147d7fb742b7bb9783b7-903453fbafe65dd9f1b72d02-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HDiJX39.png", ZEE BANGLA HD
-http://10.99.99.99:8282/ZEE.BANGLA.HD/index.m3u8?session=df8b993711d7024fdd3419ba5e04cea2d5f54336-49201654b0f6333e8db3f10f-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/ZEE.BANGLA.HD/index.m3u8?session=15cc018d914f9317126cc644d0aa4430edd3dfdb-fe8a2400e59a81d15dac405d-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nojczpy.png", STAR JALSHA HD
-http://10.99.99.99:8282/STAR.JALSHA.HD/index.m3u8?session=4d8ddfd2183abeefc2473b97cce9a06c8f81858d-08cf6789636c93ffc7e1635c-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/STAR.JALSHA.HD/index.m3u8?session=84d3247e72f47c9f4693d85e0830877f3eab687e-3adb49867cf116dcb71f74ab-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KpYZBBn.png", COLORS BANGLA HD
-http://10.99.99.99:8282/COLORS.BANGLA.HD/index.m3u8?session=a71885e073befa96a9f7099e9c31dbcfc595bfcb-5911b29139d87125434d992b-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/COLORS.BANGLA.HD/index.m3u8?session=5eb92bf38d39b1af1a593e43f00709a45eef6169-05f408d8f1b8e767a667cee7-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CBm0Kps.png", SUN BANGLA HD
 #http://103.151.61.12/SUN_BANGLA/tracks-v1a1/mono.m3u8
-http://10.99.99.99:8282/SUN.BANGLA.HD/index.m3u8?session=86caf7ac82cf50fc4944508c545dd6525d111ebb-987b5e75a0726d263be247bc-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/SUN.BANGLA.HD/index.m3u8?session=490ce91308ceb298ab50764f6590f07d613e430f-9d7c253a5ab04f68818659e2-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OpElh60.jpeg", SONY AAT
-http://10.99.99.99:8282/SONY.AAT/index.m3u8?session=4db9f9b9f460a58451101f211a21636aae5c9e0f-1f56c4ab7a0299cdd8ae8abb-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/SONY.AAT/index.m3u8?session=298c7e71c09a60cff25ee4f42e6dceef5f5733f7-a3d6877c841b5799b7b8d653-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/U1KZLGs.png", ENTERR 10 Bangla
-http://10.99.99.99:8282/ENTER10.BANGLA/index.m3u8?session=cbc4841d6a37e0d6368dd5190fb1eb989169f363-0085cc64eff5468371e6dfbf-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/ENTER10.BANGLA/index.m3u8?session=f90896381d40a7eb631380a4e4a7783f7c55b872-2a53e14bd37f8d7717eeae42-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1T1zJEA.png", Zee Bangla Sonar
-http://10.99.99.99:8282/ZEE.BANGLA.CINEMA/index.m3u8?session=639f156bd26174234afc46bf8d551dc8db34d76d-ec221f4b2cb712441f0d2501-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/ZEE.BANGLA.CINEMA/index.m3u8?session=5251f0242c84f7b6b5448e5ad94ff7dda6b08fe2-df7205c5d96066fbcc0d0705-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VVPROQO.png", COLORS BANGLA CINEMA
-http://10.99.99.99:8282/COLORS.BANGLA.CINEMA/index.m3u8?session=b37ad32e17bd5941efb1db83bf1d8a76bd9cf7ba-53a182e10f967b479cae4a8b-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/COLORS.BANGLA.CINEMA/index.m3u8?session=0e69edd0e65a875f830d4e28af94b90c411290bb-5245c77ef2c959aeff6c6cc0-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5ng7sQL.png", JALSHA MOVIES HD
-http://10.99.99.99:8282/JALSHA.MOVIES.HD/index.m3u8?session=1fafd713fced662d722c193ad9bf2364dea1d12d-aa4c1f6380411088abce7fdb-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/JALSHA.MOVIES.HD/index.m3u8?session=c42bd92fc8154229c5b572aab783d10e9833f8c2-06a0ff7744d6f80e3bcb1596-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kNF2VnT.png", Tara Bangla Cinema
 #http://103.145.48.150:90/laosat24/taratv/index.m3u8
 
@@ -121,93 +121,93 @@ http://10.99.99.99:8282/JALSHA.MOVIES.HD/index.m3u8?session=1fafd713fced662d722c
 #https://cdn-4.pishow.tv/live/1143/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/obcu0T2.png", DURANTA TV
-http://10.99.99.99:8282/DURANTA.TV.HD/index.m3u8?session=b34745f784a3a82e94e9a952a2a4c002bbcc9c56-8c518ee851c5e32c7e7f49bc-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/DURANTA.TV.HD/index.m3u8?session=9c401307e7ff8757d4019af7a9eac3e9b5c4e94e-33d1a2dc67f623b710e88b1e-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/I00iZTs.png" , CARTOON NETWORK HD+
-http://10.99.99.99:8282/CARTON.NETWORK.HD/index.m3u8?session=85d5226dd3b5b43ab4a45eb3183628972803b510-8114fb74d7f8414b7e67afa2-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/CARTON.NETWORK.HD/index.m3u8?session=a672e1256d2c448752903ff89ce037de46771120-a1118e588c6bb2cb032ae5ee-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/r6W3nOG.png", SONY YAY
-http://10.99.99.99:8282/SONY.YAY/index.m3u8?session=a6d419af2398397d9f00bf64b5125ff556b5fdaa-2e80d1b4b4c8201b02bcfaad-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/SONY.YAY/index.m3u8?session=b99642bb56d6d529772edb4de88ca161a3af4e4b-af3da1cc64e1ff4585785cfc-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Ez8T3Q7.png", HUNGAMA
-http://10.99.99.99:8282/HUNGAMA/index.m3u8?session=cfe3f9ea74d0784d495648f4ed7d1f399d491cea-93a8709e1c721550a5ef0d20-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/HUNGAMA/index.m3u8?session=da9a47db75cd3f7d36a8b30c7430c5ad0b0d7a24-b200d2fc60a10261e2b1f8c2-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JQhS8aT.png", SUPER HUNGAMA
-http://10.99.99.99:8282/SUPER.HUNGAMA/index.m3u8?session=ecf3c8bf9bbb273d9e738e8237e2aaf236a1cdd1-1d0569157622465c55409748-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/SUPER.HUNGAMA/index.m3u8?session=2423035655c51b36a7eff88e00cee35969f18fb4-8c4ae0a9af7353b5c36c6a8d-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tzYIFQ1.png", Disney Channel
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AMRCnqL.png", Boomerang
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vxNZsdu.png", NICK
-http://10.99.99.99:8282/NICK/index.m3u8?session=53b94e1e2a51a7775984cb23866ecabc9b3bb58c-59d116fd26e85651ca1b3ab7-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/NICK/index.m3u8?session=55024e40c4c85652f80b0649581ecdea6375bf74-d4460edbba93b63639619424-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/k1UGPgF.png", NICK JR.
-http://10.99.99.99:8282/NICK.JR/index.m3u8?session=2b4369a88255dac8810a49a9bad889b994fa03a9-b3471f0aedb650282ab8d0bc-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/NICK.JR/index.m3u8?session=e9c29c48badc16926277ffb44c33c18d09bea1be-7723a5b617abf0ddbb959621-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2A6bkhY.png", POGO
-http://10.99.99.99:8282/POGO/index.m3u8?session=a4dd119dabd043908802844faf57cc27ac775ec5-1f9c04c2f152a1b190da7a05-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/POGO/index.m3u8?session=f1ec865ae5fc384e2e9dd3f4af0d6a67840ab62a-53ed03fd40eae1c7203df8b4-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/u9gDZMB.png", SONIC
-http://10.99.99.99:8282/SONIC/index.m3u8?session=e939d32f4065abaa12354dadc69398b269749258-8b9125cfd16d7b8fc6f3f67d-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/SONIC/index.m3u8?session=62f8381f888029481f32e4c4a7e4a4ae2f52b3e4-fe62ff25d008fa5a8cbf65b8-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YUHRczq.png" , Discovery Kids
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UVNYqFD.png", BAL BHARAT
-http://10.99.99.99:8282/ETV.BAL.BHARAT/index.m3u8?session=aca500c42c31005a1518ccca114165964ec5293d-0bb14d35e660d79048c40695-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/ETV.BAL.BHARAT/index.m3u8?session=dd15026fb74079fd7bd74a3d24abb7638106e8aa-1208430ac2ff17cb2d6e84cd-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FQEAmq4.png", DISCOVERY HD
-http://10.99.99.99:8282/DISCOVERY.HD/index.m3u8?session=f522ca69cfca130e0f796468373dbea5f59f2923-7b338a3868d29e168635fbce-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/DISCOVERY.HD/index.m3u8?session=d42a5897abe7bc143026693324ad767b66163e96-03b29eced5c268d64af23946-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kEtwcDh.png", ANIMAL PLANET HD
-http://10.99.99.99:8282/ANIMAL.PLANET.HD/index.m3u8?session=c1dc0e72c1e9ae4437079eeb09c3082bed46efff-bbe8f4c8b0d0c22d928bc9a8-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/ANIMAL.PLANET.HD/index.m3u8?session=de92964ded1711d3885d5967797889c344cbfbd4-b7d65b9749146d9dac6a96e5-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/iw4FyLA.png", NATGEO HD
-http://10.99.99.99:8282/NATGEO.HD/index.m3u8?session=2481f9dfe49943f622ff779fd0e64b34f68593cb-70c0b9844d4147fa706467d9-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/NATGEO.HD/index.m3u8?session=f236a6fbbac01a75077800cee3f953156a8c9a2d-05dab5081fcd307c5c778dc2-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hvEBYCO.png", NATGEO WILD HD
-http://10.99.99.99:8282/NATGEO.WILD.HD/index.m3u8?session=a7360605553cb7ccd035d73aff233abfb4a78bfa-addccab42a22ad5c86c8c8a6-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/NATGEO.WILD.HD/index.m3u8?session=4a009d1fa04e8fa430f0c81ab00bee6b091654b5-c76ddc84d187126fbeed2348-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RUZJTee.png", SONY BBC EARTH HD
-http://10.99.99.99:8282/SONY.BBC.EARTH.HD/index.m3u8?session=9e03fbd78b0f6e66eabcde540a6e8f154cf4fe0b-a7ec0503149b93faa439a900-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/SONY.BBC.EARTH.HD/index.m3u8?session=d2eabb1b118abf41d386c5844f11dfcac3a6c654-3e35d9b0a35cf565c29e2fab-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DZ0TjX1.png", BBC EARTH HD
-http://10.99.99.99:8282/BBC.Earth.HD/index.m3u8?session=42c0a59c030ba1632ca956ebba2c1ba0183fee97-3b5be8df3d42153193459c08-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/BBC.Earth.HD/index.m3u8?session=2a5e0f7df0931c1a150671e1b5f052dbad49d99d-c24ac359cfd3b4003c3431c2-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yMM1UZw.png", Wild Earth
 https://wildearth-plex.amagi.tv/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DSwoe16.png", LOVE NATURE
-http://10.99.99.99:8282/LOVE.NATURE.HD/index.m3u8?session=32071f51b2fe82a8dbbc8cbba04cbb65d6a9c9f6-7458d57db7483210cae24eb1-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/LOVE.NATURE.HD/index.m3u8?session=e517bb228f98dcf282be883bda18c7d1f7f322a2-6b2820ae28145b1b5942bbf0-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2C1pdFx.png", HISTORY TV HD
-http://10.99.99.99:8282/HISTORY.TV.18.HD/index.m3u8?session=2728a7a99eee5263970c5ec69794599586b8b806-3e5f34fc2de000f56ac78bcc-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/HISTORY.TV.18.HD/index.m3u8?session=c9e6d86dadff39db980eb819185ad4f537ec8321-d0476e39967221295daec61a-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lLhFzQ8.png", TLC HD
-http://10.99.99.99:8282/TLC.HD/index.m3u8?session=cb7eab6580ccf86535a8d02aed575429e250061d-3f4be7784dba08a2c689cc3b-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/TLC.HD/index.m3u8?session=06b88fd96195210ea4c3c1ab66de08bd4917b325-83aefbbbfb7b67bbee81cc02-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bI4Fzb3.png", TRAVELXP HD
-http://10.99.99.99:8282/TRAVELXP.HD/index.m3u8?session=c7f84b46f3cd18ce95ddc4a32d7d1da3957044e4-d2be55031a7f486bac49da93-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/TRAVELXP.HD/index.m3u8?session=3379ab3b5a1fb2c76bc26cc333ce063c046b0208-5c10f0fd8617e67ffe7f7fa1-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RvcRdrA.png", SONY PIX HD
-http://10.99.99.99:8282/SONY.PIX.HD/index.m3u8?session=9af50cab5bea00e001f138bd69898212c2d82bf5-4325ec5d55cb47079aefcb67-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/SONY.PIX.HD/index.m3u8?session=5f4145ded883f393b1e3fcd8ba81b83c4ab04d39-8c936bb41d66bd1cd4fd1293-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/EF7UbuQ.png", STAR MOVIES HD
-http://10.99.99.99:8282/STAR.MOVIES.HD/index.m3u8?session=84b5709b3fdd8fbff880111876229a1457874010-21e5186af6b6b99ef5d5f7d4-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/STAR.MOVIES.HD/index.m3u8?session=da9131a6409c691a234ad4f0569e81fba52747b9-eaf83c4ad6a5352ac73f1404-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/aedZKYH.png", STAR MOVIES SELECT HD
-http://10.99.99.99:8282/STAR.MOVIES.SEL.HD/index.m3u8?session=612def95ecb03686463abd0bbc5e01ced62e6b33-f0de59e95ada00b6c8e59e4a-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/STAR.MOVIES.SEL.HD/index.m3u8?session=134f9d1f66dff3e98d2c0d7cf59de3d66e8b79d9-1cf67e54c121d0a6c94f5321-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/G3MEnP7.png", AXN HD
-http://10.99.99.99:8282/AXN.HD/index.m3u8?session=1d0aaf00ec4c78a555a67e882c95d59f09c4b659-b1e48aedfda940d73a3bc544-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/AXN.HD/index.m3u8?session=aca6d979bf0f2537aa969d54e80718bde551c937-4d750b5d82eacafafeb25c7c-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Jq8Urnj.png", LOTUS TV
-http://10.99.99.99:8282/Lotus.TV.HD/index.m3u8?session=0832b313fd0578fb17464d98293a9215dbd7369a-63934cf7ff66171053c911f1-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/Lotus.TV.HD/index.m3u8?session=815bca10e2ddfd5c6244680991aa081685175ecd-e58b3f4e132d2bb481b25765-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6Oa3NbK.png", MN PLUS
-http://10.99.99.99:8282/MN.PLUS.HD/index.m3u8?session=d297932dcf7543e9916648bfb337c28fd52f89f7-8db419a7a05b3fa9a7bd22a4-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/MN.PLUS.HD/index.m3u8?session=4042bc36040365fe720cd3b5f7fcd9709cf15460-aef94f58ebb267eb9f685a7e-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/O8h1zxA.png", MNX HD
-http://10.99.99.99:8282/MNX.HD/index.m3u8?session=6678c712f5c2111ffbca506d438d03fd759cbfec-e6ba94f0dc86df48bffc3af1-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/MNX.HD/index.m3u8?session=90b5fb4a126c405ad10e421b0ec2e1e6415b9659-86a51aecd9b71074e1fbacf7-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8p4y7fz.png", MOVIES NOW HD
-http://10.99.99.99:8282/MOVIES.NOW.HD/index.m3u8?session=1fb911e6bb732df6ef58e1810fa8bddd63f9f58a-f96474240df57f6ff2d0739d-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/MOVIES.NOW.HD/index.m3u8?session=9d60cceb85d3675e5a22611d482aa7f9b3c72a3b-28ebf5dfe42f1e7aedafe6c6-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DXZLYr1.png", ROMEDY NOW
-http://10.99.99.99:8282/ROMEDY.NOW/index.m3u8?session=0a7420dc189dd5bd1f45c26b211f40c51a76a992-5e86c6c7c008fdf1ed77c385-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/ROMEDY.NOW/index.m3u8?session=ed553a881ed783207f22aa32d4d17518a3d526b7-7d43bf3be84fed44eb3c885e-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/iCyQuLM.png", ZEE CAFE HD
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8PMPQ3b.png", AND XPLORE
-http://10.99.99.99:8282/XPLOR.HD/index.m3u8?session=590a72df6d54f1b9ba146d41db111e87c8029996-74c1ce7354786a82b00c9c87-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/XPLOR.HD/index.m3u8?session=c55c27e3283cb682ebc89273d3faae4aea0ad46b-502d653d1be2f0d08b710523-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1  tvg-logo="https://i.imgur.com/uApY2GQ.png", HUM TV
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XpMOu0w.png", Hum Masala
-http://10.99.99.99:8282/HUM.MASALA.TV/index.m3u8?session=e14e0d17038cd3c78deaa585e68cca2bea1515a5-0838df67182ee07c85b3054b-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/HUM.MASALA.TV/index.m3u8?session=21ee378b1e1d9fc3774663a88f306766161281f9-f9952656b9f5e109189551c2-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CzhJZSD.png", Hum Sitarey
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HBf1Fef.png", I Film
-http://10.99.99.99:8282/AND.PRIVE.HD/index.m3u8?session=806786ae02717e034dd50d2c42a8b6727a69f23d-2c1ace7c153102a29c12dbef-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/AND.PRIVE.HD/index.m3u8?session=0d896b1bb9d8c1025dd33ead2ea33c7b6094b8ed-6e1283029216028c95d043a9-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/v2LKrJh.png", COLORS HD
-http://10.99.99.99:8282/COLORS.HD/index.m3u8?session=143aff27c990dd543653d6e2da2a72f94e656e96-e1bae652a796a12d7dca40c1-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/COLORS.HD/index.m3u8?session=de6761d3b3219e899485423b2432fe1f51d8a3bf-8dcf2f6277d8374e6df64cef-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/IlcUYeZ.png", ZEE TV HD
-http://10.99.99.99:8282/ZEE.TV.HD/index.m3u8?session=0b252b6f55571b83364e6ed360def69bb550c5bf-8603586359ee1c54c3b074d0-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/ZEE.TV.HD/index.m3u8?session=1bf8405dde31d2317be358f1cc80bb9362bab217-e7e0d0bc4f9e89d4d0766e1f-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bZRyYpZ.png", SONY ENT HD
-http://10.99.99.99:8282/SONY.ENT.HD/index.m3u8?session=1e12597e200d9e3cef1fc12ede7840dd461808e2-cd61719728955d4b1e300a87-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/SONY.ENT.HD/index.m3u8?session=0351dc831f13c35feaf25bf88e26e86295710d45-e30dc7f692350a793eeb2798-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PVDs0pT.png", Sony SAB HD
 
 
@@ -215,19 +215,19 @@ http://10.99.99.99:8282/SONY.ENT.HD/index.m3u8?session=1e12597e200d9e3cef1fc12ed
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BGM1kA8.png", STAR PLUS HD
-http://10.99.99.99:8282/STAR.PLUS.HD/index.m3u8?session=31f68effaf942c9ebdbd400ac829cad4a7446864-375fd65b25b6cfdb947605b3-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/STAR.PLUS.HD/index.m3u8?session=1c5c66a30c060e8eaf5cf4f6d9c5e58854276539-1580529ce52b099f2ab728b3-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QIRucm6.png", STAR BHARAT HD
-http://10.99.99.99:8282/STAR.BHARAT.HD/index.m3u8?session=1e7b917032e4f2f8471f219da0a49303cc44f5ee-0687c5c19be41e26be7bb914-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/STAR.BHARAT.HD/index.m3u8?session=95fbc874d2f17800e2020afe0c8d8841857d19c2-3a631e22d1b899c2a8c682df-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/M2oAI2o.png", COLORS CINEPLEX HD
-http://10.99.99.99:8282/COLORS.CINEPLEX.HD/index.m3u8?session=8986d13d7002ba2a01bbd8df04a55c42fb7df157-b39c1eedd97fb444e952a576-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/COLORS.CINEPLEX.HD/index.m3u8?session=a1470365c59f6cb1e26731c16a1b6dfa149881bf-b1eee0ec62c55f0f089f4430-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xdvETeL.png", STAR GOLD HD
-http://10.99.99.99:8282/STAR.GOLD.HD/index.m3u8?session=9ffad4b06877cb29566e22c904a27b03d3d47b65-df6336aecc087b372c35c763-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/STAR.GOLD.HD/index.m3u8?session=40295445a174cc207a05a9afe5c95c28d316eded-0d175b7d0dc3bd4b875f5bb3-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YiNGIVa.png", STAR GOLD 2 HD
-http://10.99.99.99:8282/STAR.GOLD.2HD/index.m3u8?session=221f9ace59802cd9375a25fb849c445741fbbe06-a7ae710fdb0c80863f1805b2-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/STAR.GOLD.2HD/index.m3u8?session=a199e02770289d59a022bb4c657f2ce85d4c4522-26bcb877eafce7e00e8499dd-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8qfrwNT.png", STAR GOLD SELECT HD
-http://10.99.99.99:8282/STAR.GOLD.SEL.HD/index.m3u8?session=6237fc51d12e3275532a7e607536321a3aee4022-3c728fbf3cf2728c08d8c30a-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/STAR.GOLD.SEL.HD/index.m3u8?session=76e83e6764a830f9b57df87e454fac750ae9b5df-5081569e62e8c04aedf4fdf0-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/N9IMkAN.png", SONY MAX HD
-http://10.99.99.99:8282/SONY.MAX.HD/index.m3u8?session=f0157a640770f1e40793b66b127eb36351ef1e9f-750ec17411b9c1902b408401-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/SONY.MAX.HD/index.m3u8?session=3dc233b3e0d930c7974d6b11d70a9efbf53adcbb-7eb2a4cbecca182dad8ba510-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0oG3cx5.png", SONY MAX 1
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gY45ZvN.png", SONY MAX 2
@@ -237,7 +237,7 @@ http://10.99.99.99:8282/SONY.MAX.HD/index.m3u8?session=f0157a640770f1e40793b66b1
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7Bbrh7H.png", ZEE CINEMA HD
-http://10.99.99.99:8282/ZEE.CINEMA.HD/index.m3u8?session=3db61009b55804221a79b4e33d08e70acfbae4bc-4e7746928992a5a968c4529e-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/ZEE.CINEMA.HD/index.m3u8?session=7bdc7c757d64caca7cbb0db7106907d7844c4d69-abc36dd6e374d416adaf1d86-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1  tvg-logo="https://i.imgur.com/skX1x3r.png", Zee Bollywood
 
 
@@ -257,47 +257,47 @@ http://10.99.99.99:8282/ZEE.CINEMA.HD/index.m3u8?session=3db61009b55804221a79b4e
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SN2Y0RI.png", ZING
-http://10.99.99.99:8282/ZING.MUSIC/index.m3u8?session=600db88fd7109e7f9b2baf43e30c76aa6debb72e-b5fcbb93a4b2b4a35caf93b3-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/ZING.MUSIC/index.m3u8?session=d83bfdcafaab0b3ecb6a328a9dbeac851d576a17-a1fbc6f44f25deed31daa3be-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6M5jbRh.png", ZOOM
-http://10.99.99.99:8282/ZOOM.MUSIC/index.m3u8?session=8c4fa64187ede916b567bb99a8bcb404807f1a52-3c5ddc6dfec30daf87e0b997-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/ZOOM.MUSIC/index.m3u8?session=f3c028308c925d5b8d7d65479585e185a2e402f7-cce33d3b1f7dbddabeaab9c5-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fbOv80U.png", HITZ MUSIC
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wp7cWtF.png", Masti
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kZd8QGd.jpeg", T SPORTS
-http://10.99.99.99:8282/T-SPORTS-HD/index.m3u8?session=f50ec9fe9006d8fdee5fdb1996b4f8368868b082-9a5d0968074f6d4a68589ecb-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/T-SPORTS-HD/index.m3u8?session=752b305b5267a4b8ba3e789c1621b393c5424383-50946c080825e3566d6dd4ee-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/O9KPS6n.png", United Sports 1 HD
-http://10.99.99.99:8282/ZEE.CAFE.HD/index.m3u8?session=fd8e702b2a420e58a07098ffaa1ce7346a01623e-729d8c2a2f716ebb0e06d193-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/ZEE.CAFE.HD/index.m3u8?session=d9a704411ded21ee4764f3e5ac0dbcf889c91780-cdbe94e61d934ff2f685e94c-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zdIgkbT.png", United Sports 2 HD
-http://10.99.99.99:8282/AND.FLIX.HD/index.m3u8?session=4f96bd323555c64eff4fcb7e8fa55a12f979c617-e2ea292fbd4aa05de99431db-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/AND.FLIX.HD/index.m3u8?session=9105cf40a6f613c6899d918426bca628afdb84df-8d47885b36d229d4f8d1e5ff-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OfUWnCM.png", PTV SPORTS HD
-http://10.99.99.99:8282/PTV-SPORTS-HD/index.m3u8?session=219c8cfc17bfc37e71c9081fb17a13daad442956-b17e5f98c730cba0768b40b4-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/PTV-SPORTS-HD/index.m3u8?session=d250cc52b9d00ea5801459e81c361c9b6ce14e99-d87bdec0de0d473e37b8b069-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tXOopY9.png", STAR SPORTS 1 HD
-http://10.99.99.99:8282/STAR.SPORTS1.HD/index.m3u8?session=21db6d45dd79f4bd4b80775a6bccbd7fd21382f4-4b780486c36818f0468d09fb-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/STAR.SPORTS1.HD/index.m3u8?session=abd1ea190cec13e6f752a072cf46ec814cc9d67b-43e9d25fda3a33f58f5fd9c5-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/X6K4dkj.png", STAR SPORTS 2 HD
-http://10.99.99.99:8282/STAR.SPORTS2.HD/index.m3u8?session=5ee8734c6e83c32b92a3cbdf5eaa84e13cd6fe5e-4b61e63b7520bcea0c193fe3-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/STAR.SPORTS2.HD/index.m3u8?session=4edb44db16b23bfc34ad9481a78ccdd17f9b072b-fa870d80c4edea5cb5678912-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0KcYHhy.png", STAR SPORTS 3
-http://10.99.99.99:8282/STAR-SPORTS.3/index.m3u8?session=4437c9366e1e9852ad4752f71da43364ca5bfb64-9ecea8d5a6b97adb90d6be63-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/STAR-SPORTS.3/index.m3u8?session=56191891c83aebbd9c516ac48502beb707c8ccb1-aad2efd48adbf58ce8039403-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lm0gnq1.png", STAR SPORTS SELECT 1 HD
-http://10.99.99.99:8282/STAR.SPORTS-SEL1.HD/index.m3u8?session=b68a25fb59d7b81e1abd446bacd5c76f36254f31-bb0c25905766dc01fa4c4b48-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/STAR.SPORTS-SEL1.HD/index.m3u8?session=ed0670df76d2818cc85624c74260d41b46da6165-9e281a3538d9862fb1371c64-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UFZLdnj.png", STAR SPORTS SELECT 2 HD
-http://10.99.99.99:8282/STAR.SPORTS.SEL.2.HD/index.m3u8?session=d3ef1f7309a73905b735075ec7af20c2c5f262f6-97390257b382a1a07092eff7-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/STAR.SPORTS.SEL.2.HD/index.m3u8?session=57552238d7a49521a1780bec523915a935d68a31-72c76c7471dc573d4fee87f7-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Fg5Thnf.png", A SPORTS HD
-http://10.99.99.99:8282/A.SPORTS.HD/index.m3u8?session=93862e2d8b7dbb1d81d03f548850fe0606a6103c-eee232cb505ae2482768db2c-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/A.SPORTS.HD/index.m3u8?session=d875d20a32bdc446b27d696327fe8d4d51b6fb6d-16c0463987751f9f12a3e1c4-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FhdNdmf.png", EUROSPORTS HD
-http://10.99.99.99:8282/EUROSPORTS.HD/index.m3u8?session=ec0f39f719193db9883b8d7ee9c7cf3cefe8446b-14dd1c3fc018ae07b55dcea8-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/EUROSPORTS.HD/index.m3u8?session=8dc7f02054b00e58cafdcaaf4b24a97a3ade561d-05316bc4f3d06ce1d7066054-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tfsQfYw.png", FAST SPORTS HD
-http://10.99.99.99:8282/FAST.SPORTS.HD/index.m3u8?session=e352d98661715f2feb0a0d7ea476a670d76c25af-c5fbd0a574d2c818c7f37671-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/FAST.SPORTS.HD/index.m3u8?session=64d746c4bf8f80a94a99aad1c3308c1cf28adb34-dcce5c20580d111f1150d7db-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/yQ9nnSg.png", SONY SPORTS 1 HD
-http://10.99.99.99:8282/SONY.SPORTS.1HD/index.m3u8?session=49aa598c14a4c10f72e98b08eeb5626e00145d9e-159b23928f4f73eeeac545df-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/SONY.SPORTS.1HD/index.m3u8?session=bf86ec608fab9db3d7df84bae692dab1406bb4de-8352598ea961400f64587e45-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/aGcZmL3.png", SONY SPORTS 2 HD
-http://10.99.99.99:8282/SONY.SPORTS2.HD/index.m3u8?session=e74c7af0817c738f08af269a4f1b3d306750f071-cdd14844f5ac6d123a1bfceb-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/SONY.SPORTS2.HD/index.m3u8?session=adedea347e2147a7732fa444a290fc5a703b79d5-fa3ea56a57240cb4ddac35da-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4R1CkcA.png", SONY SPORTS 3
-http://10.99.99.99:8282/SONY.SPORTS.3/index.m3u8?session=dccfae136a60f9a74fa02e2e6df9812101e9c5c2-eeea4ef56e25f8746bbf4e42-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/SONY.SPORTS.3/index.m3u8?session=72602cdecc1fb80b999dbd406f87edb7cdf7fc3d-ebecccabcfc1f7693d0f357d-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/qUXO5a7.png", SONY SPORTS 4
-http://10.99.99.99:8282/SONY.SPORTS.4/index.m3u8?session=800422ef685cc1997b0018f977880719d71f3d2e-377f4fc87ecfbc2968445e77-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/SONY.SPORTS.4/index.m3u8?session=e454a4c5354a9b7dd8aa788be9b51761c4444141-b9da546872815fa3b61ce0a0-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/E6RkoAP.png", SONY SPORTS 5 HD
-http://10.99.99.99:8282/SONY-SPORTS.5HD/index.m3u8?session=8a50e22a499f9f8ff0f01b544a4284d746f45cd6-2b323a51671df1ea8de99f4e-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/SONY-SPORTS.5HD/index.m3u8?session=f8ee867cbbc5659dbc3367f96ad7aeb18d8b487f-1316f2a00d3272141d84e01a-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NVwAzPy.png", SSC SPORTS 1
 
 #EXTINF:-1tvg-logo="https://i.imgur.com/JeRCTsQ.png" , SSC SPORTS 5 HD
@@ -312,10 +312,10 @@ http://10.99.99.99:8282/SONY-SPORTS.5HD/index.m3u8?session=8a50e22a499f9f8ff0f01
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/w2TYGMd.png", AL JAZEERA HD
-http://10.99.99.99:8282/ALJAZEERA.HD/index.m3u8?session=8fc586889fe5dc71542290fd7fe1cb3c35187dec-4f76d4aa9af80a1f65d2a4cf-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/ALJAZEERA.HD/index.m3u8?session=265ebd1f3c67272d50386c11fb62030a820f3fce-10bcdd96853c5595fa016b30-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/On7ko5R.png", GEO NEWS HD
-http://10.99.99.99:8282/GEO.NEWS.HD/index.m3u8?session=66c660558a492b8279e204bc741df4c8c87e09b7-425ddd293d8d69b2bcf0a380-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/GEO.NEWS.HD/index.m3u8?session=6dd4500403ab2d497c2a4285e72efb3690b95425-836d699c3c236ad5a9a6cda5-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dsLxpxk.png", DW NEWS
-http://10.99.99.99:8282/DW.NEWS.HD/index.m3u8?session=9f57da876d18d05f322a143cc6a625ca35b2b9da-679da182acefd6e360c82d62-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/DW.NEWS.HD/index.m3u8?session=30cefb0f25c0158499e512a9313735fd218fef6d-1c4782d79fd59b543065c1ae-1798230056-1798219256&remote=no_check_ip
 #EXTINF:-1  tvg-logo="https://i.imgur.com/y5lS2qB.png", BBC.NEWS
-http://10.99.99.99:8282/BBC.NEWS/index.m3u8?session=6638a4369788952816374d33217682c0252c1aa9-c9c6b3211676249424a22483-1798206528-1798195728&remote=no_check_ip
+http://10.99.99.99:8282/BBC.NEWS/index.m3u8?session=3cc08477763a79e548b56b66259e94d091ec2074-bf95ee2b0ca3eee9fee9d515-1798230056-1798219256&remote=no_check_ip
